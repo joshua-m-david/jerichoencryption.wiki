@@ -1,2 +1,4 @@
 Please have a look at the following paper: http://www.iaeng.org/publication/IMECS2018/IMECS2018_pp409-415.pdf
 
+Steganography can be implemented using diffusion as suggested in the above paper.
+
